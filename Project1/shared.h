@@ -5,7 +5,7 @@
 #include <string>
 using namespace std;
 
-const int ROWS = 10, COLS = 4, MAX_ROUTES = 2, MAX_USERS = 100;
+const int ROWS = 10, COLS = 4, MAX_ROUTES = 10, MAX_USERS = 100;
 
 enum Screen {
   MAIN,
