@@ -1,0 +1,34 @@
+# Visual Studio build output and caches
+.vs/
+x64/
+Win32/
+Debug/
+Release/
+ipch/
+*.obj
+*.pdb
+*.ilk
+*.iobj
+*.ipdb
+*.tlog
+*.log
+*.idb
+*.recipe
+*.lastbuildstate
+*.exe
+*.suo
+*.user
+*.vcxproj.user
+*.VC.db
+*.VC.opendb
+
+# Generated / IDE folders
+.vscode/
+.idea/
+build/
+out/
+
+# OS clutter
+Thumbs.db
+Desktop.ini
+.DS_Store
